@@ -1,0 +1,15 @@
+[theme]
+# Primary accent color (e.g., buttons, active elements)
+primaryColor = "#4F46E5"
+
+# Background color for the main content area
+backgroundColor = "#FDFDFD"
+
+# Background color for sidebar and most interactive widgets
+secondaryBackgroundColor = "#F3F4F6"
+
+# Text color
+textColor = "#111827"
+
+# Font family
+font = "sans serif"
