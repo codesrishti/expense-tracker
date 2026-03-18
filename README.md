@@ -56,7 +56,7 @@ expense_tracker/
 
 ### 1. Clone the repository
 
-git clone https://github.com/your-username/expense-tracker.git
+git clone https://github.com/codesrishti/expense-tracker.git
 cd expense-tracker
 
 ---
